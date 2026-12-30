@@ -1,0 +1,2 @@
+StudyPilot V2.0 PWA
+Az index.html legyen a kezdőoldal. Android Chrome: nyisd meg a webcímet, várd meg a betöltést, menü > Telepítés / Hozzáadás a kezdőképernyőhöz. Teszteld repülő üzemmódban. A régi HTML Fiók menüjében készíts teljes XML mentést, majd az új alkalmazásban állítsd vissza. A böngésző adatainak törlése adatvesztést okozhat.
