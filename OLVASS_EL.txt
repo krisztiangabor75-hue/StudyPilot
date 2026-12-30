@@ -1,2 +1,6 @@
-StudyPilot V2.0 PWA
-Az index.html legyen a kezdőoldal. Android Chrome: nyisd meg a webcímet, várd meg a betöltést, menü > Telepítés / Hozzáadás a kezdőképernyőhöz. Teszteld repülő üzemmódban. A régi HTML Fiók menüjében készíts teljes XML mentést, majd az új alkalmazásban állítsd vissza. A böngésző adatainak törlése adatvesztést okozhat.
+StudyPilot V2.0 – fogadóoldal
+A repository gyökerébe töltsd fel a csomag fájljait. A meglévő index.html és manifest.json változatlan.
+Megosztandó cím: https://krisztiangabor75-hue.github.io/StudyPilot/welcome.html
+Alkalmazás: https://krisztiangabor75-hue.github.io/StudyPilot/
+A régi service worker átmenetileg az alkalmazást adhatja vissza a fogadóoldal helyett. Nyisd meg online a régi alkalmazást, majd zárd be az összes StudyPilot lapot és telepített ablakot, és nyisd meg újra. Ne töröld a webhelyadatokat, mert elveszhet a helyi adatbázis.
+A PDF letöltéséhez internet szükséges. A telepítés böngészőfüggő; a gomb szükség esetén útmutatót mutat.
